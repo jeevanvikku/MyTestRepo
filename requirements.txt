@@ -1,0 +1,10 @@
+openai
+langchain
+Chromadb
+sentence_transformers
+langchain_community
+langchain_huggingface
+PyPDF2
+transformers
+sentencepiece
+gradio
