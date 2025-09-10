@@ -91,7 +91,7 @@ def search_interactions(query, top_k=3):
 
 # Initialize Hugging Face inference client
 tokenizer = T5Tokenizer.from_pretrained("google/flan-t5-large", legacy=False)
-model = T5ForConditionalGeneration.from_pretrained("google/flan-t5-base")
+model = T5ForConditionalGeneration.from_pretrained("google/flan-t5-large")
 
 def generate_response(question, relevant_chunks):
     context = "\n\n".join(relevant_chunks)
