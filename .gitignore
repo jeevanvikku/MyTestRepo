@@ -1,4 +1,7 @@
 myenv/
 .env
-Project Document/
+Project Document.dox
+.chromasql
 chroma_storage/
+.gradio/
+__pycache__/
