@@ -63,7 +63,7 @@ except:
     collection = client.create_collection(collection_name)
     print("Created new collection")
 
-# Avoid duplicate insertion by checking if collection is empty
+
 if collection.count() == 0:
     batch_size = 50
     for i in range(0, len(all_chunks), batch_size):
