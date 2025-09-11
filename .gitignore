@@ -4,4 +4,4 @@ Project Document.dox
 .chromasql
 chroma_storage/
 .gradio/
-__pycache__/
+__pycache__/".env" 
